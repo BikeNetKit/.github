@@ -5,6 +5,7 @@ This page lists all public events around BikeNetKit - both past and upcoming.
 
 |      Date   |      Venue       | Title               | Type            | Materials                   |
 |------|------------------|----------------------------------------|---------------------------------------|----------------------------------------|
+| 2027&#x2011;03&#x2011;11 | *FOSSGIS 2027*, Heidelberg (DE)          | BikeNetKit: FOSS Python Tools zur Radnetzplanung | Demo-Session |  |
 | 2026&#x2011;11&#x2011;20 | *Kortdage 2026*, Aalborg (DK)           | BikeNetKit: Open source bicycle network software | Talk |  [Slides](https://michael.szell.net/downloads/talk_szell2026bos.pdf) [Abstract](https://kortdage.dk/godkendte-abstracts/?aid=1278) |
 | 2026&#x2011;11&#x2011;04 | *Digital Tech Summit 2026*, Copenhagen (DK)           | BikeNetKit: Open Bicycle Network Algorithms for boosting the Green Transition of European Cities | Talk | [Slides](https://michael.szell.net/downloads/talk_szell2026bob.pdf) [Abstract](https://event.ing.dk/dts6/session/4412917/bikenetkit-open-bicycle-network-algorithms-for-boosting-the-green-transition-of-european-cities) [Photos](https://nerds.itu.dk/2026/11/06/nerds-bikenetkit-at-the-digital-tech-summit/)|
 | 2026&#x2011;10&#x2011;08 | *D3A 2026*, Nyborg (DK)          | Hands-on session: BikeNetKit | Workshop | [Slides](https://michael.szell.net/downloads/talk_knepper2026bdo.pdf) [Tutorial](https://github.com/BikeNetKit/tutorials#tutorial-1-introduction-to-growbikenet-15-min) |
