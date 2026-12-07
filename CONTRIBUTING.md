@@ -1,5 +1,7 @@
 # Contributing to BikeNetKit
 
+Last updated: 2026-12-07
+
 First off, thank you for considering contributing to BikeNetKit! ❤️ It's 
 people like you that make BikeNetKit such a great toolkit.
 
@@ -62,11 +64,13 @@ TLDR: **No AI contributions accepted.**
 
 The goal of BikeNetKit is for people - researchers, software developers - to create tools for people - planners, researchers, engaged citizens. This goal necessitates a collaborative effort by a human community with limited resources. The maintainers of this community should not be burdened with reviews and technical/legal debts of "AI slop" code, apart from [many other problems associated with such code](https://blog.codeberg.org/protecting-our-floss-commons-from-llms.html). 
 
-Therefore, BikeNetKit does not accept contributions/comments by or with assistance of large language models (LLMs)/generative AI tools. Maintainers may close issues, reject pull requests, or delete comments without explanation if they suspect such an origin.[^1] We are open to revising this policy at a later date, in case new tools appear that mitigate [the problems of existing tools](https://whynoai.info).
+Therefore, BikeNetKit does not accept contributions/comments by or with assistance of large language models (LLMs)/generative AI tools.[^1] Maintainers may close issues, reject pull requests, or delete comments without explanation if they suspect such an origin.[^2] We are open to revising this policy at a later date, in case new tools appear that mitigate [the problems of existing tools](https://whynoai.info).
 
 [^1]: One singular, historic exception is the repository [`bikenetkit.org`](https://github.com/BikeNetKit/bikenetkit.org) for the already finished visualization platform, developed by one contractor who used LLM-assistance.
 
-Thus, when approaching BikeNetKit for the first time, through an issue or pull request, please let us know 1) What motivates you to contribute, and 2) How you use the software yourself. ❤️ We would love to know how people like you engage with BikeNetKit! 
+[^2]: In exceptional circumstances, like for fixing critical bugs, maintainers may override this policy - being aware that fixing any one bug could introduce multiple new bugs. The share of human code in the codebase must remain above 99% at all times.
+
+Thus, when approaching BikeNetKit for the first time, through an issue or pull request, please let us know 1) What motivates you to contribute, and 2) How you use the software yourself or would like others to use it. ❤️ We would love to know how people like you engage with BikeNetKit! 
 
 ## Development setup
 
