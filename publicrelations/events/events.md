@@ -3,7 +3,7 @@ This page lists all public events around BikeNetKit - both past and upcoming.
 
 |      Date   |      Venue       | Title               | Type            | Materials                   |
 |------|------------------|----------------------------------------|---------------------------------------|----------------------------------------|
-| 2027&#x2011;03&#x2011;11 | *FOSSGIS 2027*, Heidelberg (DE)          | BikeNetKit: FOSS Python Tools zur Radnetzplanung | Conference Demo-Session |  |
+| 2027&#x2011;03&#x2011;11 | *FOSSGIS 2027*, Heidelberg (DE)          | BikeNetKit: FOSS Python Tools zur Radnetzplanung | Conference Demo-Session | [Abstract](https://pretalx.com/fossgis2027/talk/E7MQWL/) |
 | 2027&#x2011;01&#x2011;21 | *NIAM 2027*, Berlin (DE)           | Nachhaltig auf ganzer Strecke: BikeNetKit als Fallstudie für wartungsfreie, datenintensive Webanwendungen | Conference Talk |  |
 | 2027&#x2011;01&#x2011;19 | *JUST STREETS Webinar*, online          | Mind the Gap! – Making Cycling Networks in Our Cities Work | Webinar | [Event](https://www.linkedin.com/events/7536830244620554240/) [Stream](teams.microsoft.com/meet/337643613615221?p=FNP6aIggadcCZ0wcM8) |
 | 2026&#x2011;11&#x2011;20 | *Kortdage 2026*, Aalborg (DK)           | BikeNetKit: Open source bicycle network software | Conference Talk |  [Slides](https://michael.szell.net/downloads/talk_szell2026bos.pdf) [Abstract](https://kortdage.dk/godkendte-abstracts/?aid=1278) |
